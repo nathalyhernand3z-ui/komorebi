@@ -1,0 +1,19 @@
+{
+  "name": "KOMOREBI — El pequeño mundo",
+  "short_name": "KOMOREBI",
+  "description": "Explora una isla mágica llena de bosques, pueblos y recuerdos.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff7f3",
+  "theme_color": "#e99aba",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
